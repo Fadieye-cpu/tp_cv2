@@ -1,0 +1,40 @@
+@font-face {
+    font-family: 'Sensation';
+    src: url('../resources/Sansation_Regular.ttf');
+}
+
+.lightZone {
+    background-color: #ECF2FE; 
+    color: #596474;
+}
+
+.darkZone {
+    background-color: #596474; 
+    color: #ECF2FE;
+}
+
+.lightZone h1 {
+    border-bottom: 2px solid #596474;
+    font-size: 38px;
+}
+
+.darkZone h1 {
+    border-bottom: 2px solid #ECF2FE;
+    font-size: 38px;
+}
+
+.lightZone section section h1 {
+    border: none;      
+    font-size: 20px;    
+}
+
+header span {
+    font-family: 'Sensation';
+    font-size: 38px;          
+}
+
+.container{
+    border: solid 2px #596474;
+}
+
+

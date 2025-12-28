@@ -1,0 +1,21 @@
+/* You can add global styles to this file, and also import other style files */
+@font-face {
+    font-family: 'Sansation';
+    src: url('/fonts/Sansation_Regular.ttf') format('truetype');
+}
+
+:root {
+  
+  --bs-primary: #1a237e;   
+  --bs-secondary: #f5f5f5; 
+  
+  --bs-primary-rgb: 26, 35, 126; 
+}
+
+.bg-primary {
+    background-color: var(--bs-primary) !important;
+}
+
+.bg-secondary {
+    background-color: var(--bs-secondary) !important;
+}
